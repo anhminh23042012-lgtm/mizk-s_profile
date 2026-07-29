@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizk Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+    <div class="volume-control">
+        <i class="fa-solid fa-volume-high"></i>
+        <input 
+            type="range"
+            id="volume"
+            min="0"
+            max="100"
+            value="40">
+    </div>
+    <div class="intro-screen" id="intro">
+        <h1>
+            CLICK TO SEE MY PROFILE
+        </h1>
+    </div>
+    <video  muted loop playsinline id="bg-video">
+        <source src="bc0e49eb3b56fa734fe963df41572cd4.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <main class="profile-card">
+        <div class="profile-header">
+            <div class="avatar-box">
+                <video class="avatar-video" autoplay muted loop playsinline>
+                    <source src="c12a7680876b62e60088a26424c56aa7.mp4" type="video/mp4">
+                </video>
+            </div>
+            <h1 class="name">
+                Mizk
+            </h1>
+        </div> 
+        <p class="bio">
+            HI 😃
+            <br>
+            Welcome to my profile ❤️
+        </p>
+        <div class="social">
+            <a href="https://www.facebook.com/profile.php?id=61590757672550&locale=vi_VN" target="_blank">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://discord.com/users/1344287746054946817" target="_blank">
+                <i class="fab fa-discord"></i>
+            </a>
+            <a href="https://www.roblox.com/vi/users/4540758202/profile" target="_blank">
+                <i class="fa-solid fa-gamepad"></i>
+            </a>
+            <a href="https://www.youtube.com/@AnhMinhTr%E1%BA%A7n-e4v" target="_blank">
+                <i class="fab fa-youtube"></i>
+            </a>
+            <a href="https://www.tiktok.com/@auozbq?lang=vi-VN" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+        <div class="stats">
+            <div class="item">
+                <i class="fa-solid fa-heart"></i>
+                <span id="visit-count">0</span>
+            </div>
+            <div class="item">
+                <i class="fa-solid fa-eye"></i>
+                <span id="online-count">0</span>
+            </div>
+            <div class="item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Vietnam</span>
+            </div>
+        </div>
+        <div class="friend-card">
+            <video class="friend-video" autoplay muted loop playsinline>
+                <source src="c12a7680876b62e60088a26424c56aa7.mp4" type="video/mp4">
+            </video>
+            <div>
+                <h3>I'm a sigma player 😎</h3>
+                <p>I'm mizk 😉</p>
+            </div>
+        </div>
+        <div class="music-card">
+            <a href="https://www.youtube.com/watch?v=erfvDZyfYT4&list=RDerfvDZyfYT4&start_radio=1" target="_blank">
+                 <img src="Ảnh chụp màn hình 2026-07-28 162556.png" class="cover">
+            </a>
+            <div class="music-info">
+                <h3 id="music-title">
+                    Background Music
+                </h3>
+                <input 
+                    type="range" 
+                    id="progress" 
+                    value="0"
+                    min="0"
+                    max="100">
+            </div>
+            <button id="play">
+                <i class="fa-solid fa-play"></i>
+            </button>
+        </div>
+    </main>
+    <audio id="audio" loop>
+        <source src="erfvDZyfYT4-3c553bf062c7583060663b0d6059209c420.mp3" type="audio/mpeg">
+    </audio>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
